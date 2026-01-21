@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Management System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <span>Hostel Hub</span>
+                <img src="hostel logo.jpg" alt="Hostel Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="#dashboard"><i class="fas fa-home"></i><span>Dashboard</span></a></li>
+                    <li><a href="#students"><i class="fas fa-users"></i><span>Students</span></a></li>
+                    <li><a href="#rooms"><i class="fas fa-bed"></i><span>Rooms</span></a></li>
+                    <li><a href="#payments"><i class="fas fa-money-bill-wave"></i><span>Payments</span></a></li>
+                    <li><a href="#complaints"><i class="fas fa-exclamation-circle"></i><span>Complaints</span></a></li>
+                    <li><a href="#staff"><i class="fas fa-user-tie"></i><span>Staff</span></a></li>
+                    <li><a href="#settings"><i class="fas fa-cog"></i><span>Settings</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar"><i class="fas fa-search"></i><input type="text" placeholder="Search..."></div>
+                <div class="user-profile"><i class="fas fa-user-circle admin-icon"></i> <span>Admin</span>
+        </div>
+
+            </header>
+
+            <!-- DASHBOARD -->
+            <div class="tab-content active" id="dashboard">
+                <h2>Dashboard Overview</h2>
+                <div class="stats-container">
+                    <div class="stat-card"><i class="fas fa-users"></i>
+                        <h3>Total Students</h3>
+                        <p id="total-students">0</p>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-bed"></i>
+                        <h3>Occupied Rooms</h3>
+                        <p id="occupied-rooms">0</p>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-money-bill-wave"></i>
+                        <h3>Pending Payments</h3>
+                        <p id="pending-payments">0</p>
+                    </div>
+                    <div class="stat-card"><i class="fas fa-exclamation-circle"></i>
+                        <h3>Active Complaints</h3>
+                        <p id="active-complaints">0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STUDENTS -->
+            <div class="tab-content" id="students">
+                <div class="tab-header">
+                    <h2>Students</h2>
+                    <button class="btn btn-primary" id="add-student-btn"><i class="fas fa-plus"></i> Add
+                        Student</button>
+                </div>
+                <div class="table-container">
+                    <table id="students-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Room</th>
+                                <th>Phone</th>
+                                <th>Gender</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div><br>
+
+            <!-- ROOMS -->
+            <div class="tab-content" id="rooms">
+                <div class="tab-header">
+                    <h2>Rooms</h2>
+                    <button class="btn btn-primary" id="add-room-btn"><i class="fas fa-plus"></i> Add Room</button>
+                </div>
+                <div class="table-container">
+                    <table id="rooms-table">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Type</th>
+                                <th>Capacity</th>
+                                <th>Occupied</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div><br>
+
+            <!-- PAYMENTS -->
+            <div class="tab-content" id="payments">
+                <div class="tab-header">
+                    <h2>Payments</h2>
+                    <button class="btn btn-primary" id="add-payment-btn"><i class="fas fa-plus"></i> Add
+                        Payment</button>
+                </div>
+                <div class="table-container">
+                    <table id="payments-table">
+                        <thead>
+                            <tr>
+                                <th>Receipt</th>
+                                <th>Student</th>
+                                <th>Amount</th>
+                                <th>Date</th>
+                                <th>Method</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div><br>
+
+            <!-- COMPLAINTS -->
+            <div class="tab-content" id="complaints">
+                <div class="tab-header">
+                    <h2>Complaints</h2>
+                    <button class="btn btn-primary" id="add-complaint-btn"><i class="fas fa-plus"></i> Add
+                        Complaint</button>
+                </div>
+                <div class="table-container">
+                    <table id="complaints-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student</th>
+                                <th>Issue</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div><br>
+
+            <!-- STAFF -->
+            <div class="tab-content" id="staff">
+                <div class="tab-header">
+                    <h2>Staff</h2>
+                    <button class="btn btn-primary" id="add-staff-btn"><i class="fas fa-plus"></i> Add Staff</button>
+                </div>
+                <div class="table-container">
+                    <table id="staff-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Position</th>
+                                <th>Phone</th>
+                                <th>Shift</th>
+                                <th>Salary</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div><br>
+
+            <!-- SETTINGS -->
+            <div class="tab-content" id="settings">
+                <h2>System Settings</h2><br>
+                <div class="settings-form">
+                    <div class="form-group"><label>Hostel Name</label><input type="text" id="hostel-name"></div><br>
+                    <div class="form-group"><label>Hostel Address</label><textarea id="hostel-address"></textarea></div><br>
+                    <div class="form-group"><label>Contact</label><input type="text" id="hostel-contact"></div><br>
+                    <div class="form-actions"><button class="btn btn-primary" id="save-settings">Save Settings</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
